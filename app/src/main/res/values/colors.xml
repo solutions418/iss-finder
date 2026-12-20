@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF05080D</color>
+    <color name="panel">#A0101418</color>
+    <color name="card">#FF111821</color>
+    <color name="text_primary">#FFECEFF1</color>
+    <color name="text_secondary">#FFB0BEC5</color>
+    <color name="accent">#FF80D8FF</color>
+    <color name="warning">#E0FF8F00</color>
+    <color name="icon_background">#FF0B1A33</color>
+
+    <!-- the station and its path -->
+    <color name="iss">#FFFFFFFF</color>
+    <color name="iss_panel">#FF64B5F6</color>
+    <color name="path">#FF80D8FF</color>
+    <color name="path_shadow">#FF78909C</color>
+    <color name="start_marker">#FFFFE082</color>
+
+    <!-- status chips -->
+    <color name="status_visible">#FF81C784</color>
+    <color name="status_low">#FFFFD54F</color>
+    <color name="status_bright">#FF90A4AE</color>
+    <color name="status_shadow">#FF64B5F6</color>
+    <color name="status_below">#FF455A64</color>
+
+    <!-- brightness chips -->
+    <color name="mag_very_bright">#FFFFE082</color>
+    <color name="mag_bright">#FFC5E1A5</color>
+    <color name="mag_easy">#FFB0BEC5</color>
+    <color name="mag_faint">#FF78909C</color>
+</resources>

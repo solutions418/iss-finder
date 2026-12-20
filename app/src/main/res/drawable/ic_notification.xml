@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- notification icon: the station, white silhouette -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2,6h3.5v5h-3.5zM2,13h3.5v5h-3.5zM6.5,6h3.5v5h-3.5zM6.5,13h3.5v5h-3.5zM14,6h3.5v5h-3.5zM14,13h3.5v5h-3.5zM18.5,6h3.5v5h-3.5zM18.5,13h3.5v5h-3.5zM1.5,11.3h21v1.4h-21zM10.6,8h2.8v8h-2.8z" />
+</vector>

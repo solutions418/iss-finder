@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the space station on its orbit -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- orbit arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9080D8FF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M24,72 Q54,30 86,40" />
+    <!-- solar panels -->
+    <path android:fillColor="#FF64B5F6" android:pathData="M30,42h9v9h-9zM30,55h9v9h-9zM41,42h9v9h-9zM41,55h9v9h-9z" />
+    <path android:fillColor="#FF64B5F6" android:pathData="M58,42h9v9h-9zM58,55h9v9h-9zM69,42h9v9h-9zM69,55h9v9h-9z" />
+    <!-- truss -->
+    <path android:fillColor="#FFECEFF1" android:pathData="M28,52h52v2.6h-52z" />
+    <!-- modules -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M50.5,45h7v16h-7z" />
+    <path android:fillColor="#FFCFD8DC" android:pathData="M47,57h14v4h-14z" />
+    <!-- stars -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M32,32 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
+    <path android:fillColor="#FFFFE082" android:pathData="M76,74 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M72,30 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+</vector>
