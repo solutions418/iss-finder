@@ -15,7 +15,7 @@
 
     <!-- about -->
     <string name="about">About</string>
-    <string name="about_html"><![CDATA[Version %1$s<br><br>Shows where the International Space Station is in your sky, over the camera picture, and when you can see it pass over.<br><br><a href="https://github.com/solutions418">github.com/solutions418</a><br><br>Orbit data from CelesTrak (celestrak.org), downloaded at most once a day when you open the app. Positions are worked out on the phone, so it also works offline.<br><br>Free software under the GNU GPL v3. No ads, no tracking.]]></string>
+    <string name="about_html"><![CDATA[Version %1$s<br><br>Shows where the International Space Station is in your sky, over the camera picture, and when you can see it pass over.<br><br>By <a href="https://github.com/solutions418">github.com/solutions418</a><br>Source: <a href="https://github.com/solutions418/iss-finder">github.com/solutions418/iss-finder</a><br><br>Orbit data from CelesTrak (celestrak.org), downloaded at most once a day when you open the app. Positions are worked out on the phone, so it also works offline.<br><br>Free software under the GNU GPL v3. No ads, no tracking.]]></string>
 
     <!-- the ISS now -->
     <string name="card_now">International Space Station</string>

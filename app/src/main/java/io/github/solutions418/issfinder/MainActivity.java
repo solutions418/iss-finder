@@ -466,21 +466,17 @@ public class MainActivity extends Activity implements SensorEventListener, Camer
     // ---------------------------------------------------------------- about
 
     private void showAbout() {
-        TextView tv = new TextView(this);
-        int pad = Math.round(24 * getResources().getDisplayMetrics().density);
-        tv.setPadding(pad, pad / 2, pad, 0);
-        tv.setTextSize(15);
-        tv.setTextColor(getColor(R.color.text_primary));
-        tv.setLinkTextColor(getColor(R.color.accent));
-        tv.setText(Html.fromHtml(getString(R.string.about_html, BuildConfig.VERSION_NAME),
-                Html.FROM_HTML_MODE_LEGACY));
-        tv.setMovementMethod(LinkMovementMethod.getInstance());
-        new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        AlertDialog d = new AlertDialog.Builder(this)
                 .setTitle(R.string.app_name)
                 .setIcon(R.mipmap.ic_launcher)
-                .setView(tv)
+                .setMessage(Html.fromHtml(getString(R.string.about_html, BuildConfig.VERSION_NAME),
+                        Html.FROM_HTML_MODE_LEGACY))
                 .setPositiveButton(R.string.close, null)
                 .show();
+        TextView message = d.findViewById(android.R.id.message);
+        if (message != null) {
+            message.setMovementMethod(LinkMovementMethod.getInstance());
+        }
     }
 
     // ---------------------------------------------------------------- orbit data

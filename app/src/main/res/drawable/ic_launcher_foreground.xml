@@ -5,6 +5,8 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Scaled in a little so the station sits inside the face of the background. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.8" android:scaleY="0.8">
     <!-- orbit arc -->
     <path
         android:fillColor="#00000000"
@@ -24,4 +26,5 @@
     <path android:fillColor="#FFFFFFFF" android:pathData="M32,32 m-1.4,0 a1.4,1.4 0 1,0 2.8,0 a1.4,1.4 0 1,0 -2.8,0" />
     <path android:fillColor="#FFFFE082" android:pathData="M76,74 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
     <path android:fillColor="#FFFFFFFF" android:pathData="M72,30 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    </group>
 </vector>
